@@ -172,7 +172,7 @@ Potential enhancements:
 
 # 👨‍💻 Author
 
-**Aniket Singh**
+**Aditya Tripathi**
 
 Final Year Engineering Project  
 AI / Machine Learning Enthusiast
